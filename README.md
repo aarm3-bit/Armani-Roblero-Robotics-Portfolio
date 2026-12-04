@@ -2,5 +2,5 @@
 
 
 
-# Body-Temperature-Robotics-Portfolio
+# Body-Temperature-Robotic-Portfolio
 
