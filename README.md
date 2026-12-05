@@ -2,9 +2,9 @@
 
 ## About Me
 
-I'm a first-year Artificial Intelligence student at Houston Community College. My main interests are robotics, machine learning, and human robot interaction.
+I'm a first year Artificial Intelligence student at Houston Community College. My main interests are robotics, machine learning, and human robot interaction.
 
-Coming into my first semester, I didn't have much hands-on experience with robotics. Over the past four months, I've learned how to assemble a robot, work with different sensors and motors, and troubleshoot problems when things don't work as expected.
+Coming into my first semester, I didn't have much hands on experience with robotics. Over the past four months, I've learned how to assemble a robot, work with different sensors and motors, and troubleshoot problems when things don't work as expected.
 
 There were times when my team and I had to go back through our code or hardware to figure out what went wrong, but those were some of the moments where I learned the most.
 
