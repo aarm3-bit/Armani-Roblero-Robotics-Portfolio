@@ -89,7 +89,7 @@ Working alongside my teammates also taught me the importance of communication, s
 
 ## Future Goals
 
-Being only in my first year of college, I know there's still a lot for me to learn. These projects have helped me develop a stronger interest in robotics, especially humanoid robotics and how AI can improve human-robot interaction.
+Being only in my first year of college, I know there's still a lot for me to learn. These projects have helped me develop a stronger interest in robotics, especially humanoid robotics and how AI can improve human robot interaction.
 
 Moving forward, I want to gain more experience outside of the classroom through personal projects, internships, and undergraduate research opportunities.
 
