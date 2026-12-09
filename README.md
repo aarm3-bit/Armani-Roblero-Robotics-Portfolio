@@ -13,7 +13,7 @@
 
 I'm a first year Artificial Intelligence student at Houston Community College with an interest in robotics, machine learning, and human robot interaction.
 
-Coming into my first semester, I didn't have much experience working with robotics. Over the past four months, I've learned how to assemble a robot, calibrate motors, work with sensors, troubleshoot hardware, and integrate artificial intelligence into a physical system.
+Coming into my first semester, I didn't have much experience working with robotics. Over the past four months, I've learned how to assemble a robot, calibrate motors, work with sensors, troubleshoot hardware, and explore ways to integrate artificial intelligence into physical machines.
 
 There were many times when things didn't work as expected, but having to figure out what went wrong was one of the most valuable parts of my experience.
 
@@ -54,9 +54,10 @@ This project helped me build the foundation I needed before working on more adva
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-059669?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Completed_Capstone-success?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Capstone_Prototype-success?style=flat-square)
 
 **Houston Community College | ITAI 2374**
 
@@ -64,11 +65,15 @@ This project helped me build the foundation I needed before working on more adva
 
 #### About the Project
 
-For our final robotics project, my teammates Idris, Ibrahim, Esbeide, and I worked together to develop ScoutDog using the SunFounder PiDog and Raspberry Pi 5.
+For our final robotics project, my teammates Idris, Ibrahim, Esbeide, and I worked on a project called ScoutDog using the SunFounder PiDog and Raspberry Pi 5.
 
-Our original idea was to create a robot that could measure a person's body temperature without physical contact. As we continued working with the robot, we wanted to explore what else we could do with it.
+Our original idea was to develop a robot that could measure a person's body temperature without physical contact. During the semester, we explored different sensors, local AI models, and ways to combine artificial intelligence with robotics.
 
-We eventually expanded our project to include computer vision, human detection, local AI models, supervised person following, and a web dashboard that allows an operator to control and monitor the robot remotely.
+As the project progressed, our focus shifted toward computer vision, human detection, supervised person following, and remote robot control.
+
+My teammate Ibrahim Hasan developed the web dashboard and completed the final build of ScoutDog. Idris Junaid maintains our main project repository, where the final implementation and technical documentation can be found.
+
+The temperature monitoring concept was part of our earlier research and development but was not included in the final version of ScoutDog.
 
 #### Project Features
 
@@ -77,10 +82,10 @@ We eventually expanded our project to include computer vision, human detection, 
 * Local AI integration using Ollama
 * Supervised person following
 * AI assisted patrol
-* Web dashboard for robot control
+* Web dashboard for remote monitoring and control
 * Real time sensor monitoring
 * Remote access through SSH
-* Session based security
+* Browser session security
 * Automatic motion safety controls
 
 #### Technologies and Hardware
@@ -90,74 +95,116 @@ We eventually expanded our project to include computer vision, human detection, 
 | Raspberry Pi 5 | Main computing system |
 | SunFounder PiDog | Quadruped robotics platform |
 | Robot HAT+ 5 | Motor and hardware control |
-| HuskyLens | Human and object recognition |
+| HuskyLens | AI visual recognition |
 | OwlSight Camera | Live visual monitoring |
-| Ultrasonic Sensor | Distance measurement |
-| Python | Robot programming and backend |
-| JavaScript, HTML, CSS | Web control dashboard |
+| Ultrasonic Sensor | Forward distance measurement |
+| Heat Sinks | Passive cooling |
+| Python | Robotics programming and backend |
+| JavaScript, HTML, CSS | Web dashboard |
 | Linux and SSH | System configuration and remote access |
 | Ollama | Local artificial intelligence |
-| I2C | Communication between hardware components |
+| I2C | Sensor and hardware communication |
 
 #### My Contributions and Experience
 
-* Worked with robot assembly and hardware integration.
-* Gained experience with soldering, wiring, and electronic connections.
-* Troubleshot sensor communication and hardware issues.
-* Experimented with local AI models using Ollama.
-* Worked with Raspberry Pi and Linux configurations.
-* Collaborated with my teammates during testing and development.
+Throughout the semester, my involvement focused on learning how the robot works, exploring different sensors, troubleshooting problems, and experimenting with artificial intelligence.
 
-One of my favorite parts of this project was learning about the electrical engineering side of robotics. Getting the opportunity to work with electronic components and understand how they communicate with the Raspberry Pi gave me a different perspective on robotics.
+* Explored contactless body temperature monitoring using the GY906/MLX90614 infrared sensor.
+* Worked with electronic components and sensor connections.
+* Gained experience with soldering and wiring.
+* Troubleshot hardware and software issues.
+* Experimented with local AI models using Ollama.
+* Worked with Raspberry Pi, Linux, and SSH.
+* Documented my robotics coursework and project experience through this GitHub portfolio.
+* Collaborated with my teammates throughout the semester.
+
+One of my favorite parts of this project was getting into the electrical engineering side of robotics. Learning about soldering, connecting wires, and understanding how sensors communicate with the Raspberry Pi gave me experience outside of programming.
+
+#### Team Contributions
+
+As a team, we worked on expanding the capabilities of the original SunFounder PiDog.
+
+Our collective hardware contributions included:
+
+* Adding the HuskyLens AI vision sensor.
+* Modifying the robot's head to accommodate the upgraded OwlSight camera.
+* Installing heat sinks on the Raspberry Pi for passive cooling.
+* Exploring sensor communication and hardware integration.
+* Developing ScoutDog from our earlier PiDog project.
+
+Ibrahim Hasan completed the final robot build and developed the Mission Control web dashboard.
+
+Idris Junaid maintains the ScoutDog repository and its project documentation.
+
+Everyone contributed to the project in different ways, and working together allowed us to learn from each other's experience.
+
+[**View Team Collaboration and Attribution**](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/TEAM_COLLABORATION.md)
 
 #### Project Results
 
-* Integrated computer vision and local AI into a quadruped robotics platform.
-* Developed a web dashboard for remote control and visual monitoring.
-* Demonstrated supervised robot movement and person following.
-* Implemented motion safety controls and browser session security.
-* Our team's final software passed 195 mocked software tests.
+According to our team's recorded verification results:
 
-ScoutDog was developed as a supervised robotics prototype. Fully autonomous navigation and individual person identification were not established during our testing.
+* 195 mocked software tests passed locally and on the Raspberry Pi.
+* Manual movement and head controls were demonstrated.
+* HuskyLens successfully detected a person category.
+* Stationary AI watch was demonstrated using a local AI model.
+* Supervised person following was tested.
+* The final following test recorded 20 completed forward cycles and 4 completed right turns.
 
-[View Verified Project Results](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/VERIFIED_RESULTS.md)
+ScoutDog was developed as a supervised robotics prototype. These results do not establish fully autonomous navigation, individual person identification, or complete obstacle avoidance.
+
+[**View Recorded Verification Results**](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/VERIFIED_RESULTS.md)
 
 #### What I Learned
 
-Throughout these four months, I learned a lot about robotics that I had never been exposed to before.
+Looking back at the beginning of the semester, it is interesting to see how much I learned in just four months.
 
-There were times when we spent hours trying to figure out why something wasn't working. Sometimes it was a sensor that wasn't responding, a hardware connection, or an issue with the code. Having to deal with these problems taught me how to troubleshoot and look for different solutions.
+There were times when we spent hours trying to figure out why a sensor was not responding or why something was not working correctly. Having to deal with these problems helped me become more comfortable troubleshooting both hardware and software.
 
-Coming into this semester as an Artificial Intelligence student, I didn't realize how much went into building a robot outside of programming. This project helped me understand the importance of both hardware and software.
+Working alongside my teammates also allowed me to learn from their experience. Seeing how Ibrahim brought the final robot and dashboard together showed me how much more there is to learn about robotics and software development.
 
-I also enjoyed working with my teammates because we all brought different ideas and knowledge to the project. Looking back at where I started, I'm proud of how much I've learned in a short amount of time.
+Coming into college as an Artificial Intelligence student, I did not realize how important electrical engineering was when working with robotics. This project gave me the opportunity to explore that side of technology and understand how hardware and software work together.
+
+One thing I took away from this semester is that there is usually more than one way to solve a problem. Sometimes a problem that seems to be related to the code can actually be caused by a hardware connection or an issue with a sensor.
+
+Moving forward, I want to continue learning about humanoid robotics, autonomous systems, and human robot interaction.
 
 #### Project Team
 
 **Houston Community College | Team 3**
 
 * Armani Roblero Mejia
-* Idris Junaid
-* Ibrahim Hasan
 * Esbeide Ibarra
+* Ibrahim Hasan
+* Idris Junaid
 
-#### Full Project Repository
+#### Project Repositories
 
-My teammate Idris maintains our main ScoutDog repository. It includes our source code, hardware configurations, technical documentation, system architecture, testing results, and final presentation.
+The complete ScoutDog implementation is available through my teammate Idris's GitHub repository. It includes the source code, web dashboard, hardware configurations, technical reports, testing results, and final project presentation.
 
 [![ScoutDog Repository](https://img.shields.io/badge/GitHub-View_Full_ScoutDog_Project-181717?style=for-the-badge&logo=github)](https://github.com/IdrisJunaidAI/ScoutDog)
 
-Additional project documentation:
+Our earlier temperature monitoring research and project documentation can also be found below.
 
-* [System Architecture](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/ARCHITECTURE.md)
-* [Hardware Configuration](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/hardware/CONFIGURATION.md)
-* [Mission Control Dashboard](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/DASHBOARD.md)
-* [Technical Report](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/ScoutDog_Technical_Report.pdf)
-* [Team Contributions](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/TEAM_COLLABORATION.md)
+[**View PiDog TempSense AI Project**](https://github.com/IdrisJunaidAI/PiDog-TempSense-AI)
+
+#### Additional Documentation
+
+| Documentation | Description |
+| --- | --- |
+| [System Architecture](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/ARCHITECTURE.md) | Overview of the system and how its components communicate |
+| [Hardware Configuration](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/hardware/CONFIGURATION.md) | Hardware components and sensor integration |
+| [Mission Control Dashboard](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/DASHBOARD.md) | Robot controls and monitoring features |
+| [Technical Report](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/ScoutDog_Technical_Report.pdf) | Complete technical project documentation |
+| [Team Contributions](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/TEAM_COLLABORATION.md) | Team collaboration and project attribution |
+| [Verified Results](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/VERIFIED_RESULTS.md) | Software tests and recorded hardware observations |
+| [Final Presentation](https://github.com/IdrisJunaidAI/ScoutDog/blob/main/docs/ScoutDog_Presentation.pdf) | Final robotics project presentation |
 
 ---
 
 ## Technical Experience
+
+The following are areas I have gained experience in through my coursework, personal experimentation, and team projects. I am continuing to develop my knowledge in each of these areas.
 
 ### Programming and Artificial Intelligence
 
@@ -194,6 +241,8 @@ Additional project documentation:
 
 ## Research Interests
 
+I'm interested in exploring how artificial intelligence can be integrated into robotics and used to solve problems outside of the classroom.
+
 * Humanoid Robotics
 * Artificial Intelligence and Robotics Integration
 * Human Robot Interaction
@@ -202,11 +251,13 @@ Additional project documentation:
 * Computer Vision
 * Healthcare Robotics
 
+I'm especially interested in learning how robots can interact with humans, understand their surroundings, and potentially assist people in everyday environments.
+
 ---
 
 ## Future Goals
 
-Being in my first year of college, I know there's still a lot for me to learn. My experience with these projects has made me more interested in robotics, especially humanoid robotics and how artificial intelligence can improve the way humans interact with robots.
+Being in my first year of college, I know there is still a lot for me to learn. My experience with these projects has made me more interested in robotics, especially humanoid robotics and how artificial intelligence can improve the way humans interact with robots.
 
 I want to gain more experience outside of the classroom through personal projects, internships, and undergraduate research opportunities.
 
@@ -219,6 +270,8 @@ This portfolio will continue to grow as I take on new projects throughout my edu
 ## Connect With Me
 
 I'm always open to connecting with students, researchers, and professionals who share an interest in artificial intelligence and robotics.
+
+I'm also interested in internship opportunities, undergraduate research, and collaborative projects where I can continue learning and gaining hands on experience.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armani-roblero-mejia-655a26427)
 
