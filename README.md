@@ -1,4 +1,6 @@
-# Robotics & AI Portfolio
+# Armani Roblero Mejia | Robotics & AI Portfolio
+
+Artificial Intelligence Student at Houston Community College
 
 ## About Me
 
