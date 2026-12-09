@@ -21,6 +21,10 @@ I created this portfolio to document my projects, showcase what I've learned, an
 The PiDog was my first hands-on robotics project using a Raspberry Pi 5. Throughout the semester, I learned how to assemble the robot, calibrate servo motors, work with sensors, and modify Python code.
 
 I also experimented with large language models using Ollama to explore how AI could improve the way a robot interacts with humans.
+<p align="center">
+  <img src="Robotics-Portfolio/Image/pidog-1-300.webp" width="250">
+  <img src="Robotics-Portfolio/Image/pidog-2-300.webp" width="250">
+</p>
 
 [View Robotics Project](./Robotics-Portfolio)
 
